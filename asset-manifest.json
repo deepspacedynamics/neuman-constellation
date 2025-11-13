@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/neuman-constellation/static/css/main.e6c13ad2.css",
+    "main.js": "/neuman-constellation/static/js/main.0a8a554c.js",
+    "index.html": "/neuman-constellation/index.html",
+    "main.e6c13ad2.css.map": "/neuman-constellation/static/css/main.e6c13ad2.css.map",
+    "main.0a8a554c.js.map": "/neuman-constellation/static/js/main.0a8a554c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.0a8a554c.js"
+  ]
+}
